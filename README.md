@@ -4,7 +4,7 @@
 
 # SUBMARINE
 
-**SUBMARINE** is an open-source, topology-preserving geometric deep learning framework for joint macro- and microstructural surface-based analysis of the transient fetal subplate *in vivo*. Operating directly on $T_2$-weighted fetal MRI and conditioned on gestational age (GA), SUBMARINE deforms white matter surfaces inward—regularised by Lagrangian kinetic energy and scale-invariant face-shear constraints—to reconstruct explicit, vertex-correspondent inner subplate surfaces without test-time tissue segmentations. Paired with aligned diffusion MRI ($d$MRI), the framework enables depth-resolved laminar sampling and quantitative mapping of subplate thickness and diffusion microstructure across cortical folding.
+**SUBMARINE** is an open-source, topology-preserving geometric deep learning framework for joint macro- and microstructural surface-based analysis of the transient fetal subplate *in vivo*. Operating directly on T2-weighted fetal MRI and conditioned on gestational age, SUBMARINE deforms white matter surfaces inward, regularised by Lagrangian kinetic energy and scale-invariant face-shear constraints, to reconstruct explicit, vertex-correspondent inner subplate surfaces without test-time tissue segmentations. Paired with aligned diffusion MRI, the framework enables depth-resolved laminar sampling and quantitative mapping of subplate thickness and diffusion microstructure across cortical folding.
 
 ## Related Repositories
 
