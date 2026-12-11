@@ -1,12 +1,12 @@
 #!/bin/bash
 
-######## You can run:
-
 # ==============================================================================
 # SCRIPT CONFIGURATION
 # ==============================================================================
 PYTHON_CODE="train-submarine-wkinetic-wshear.py"
-TSV_PATH="/PATH/TO/TSV-FOLDERS/" # train.tsv / valid.tsv / test.tsv
+# Path below expects header with:
+# subject_id  scan_age  img_wm_path(path to registered T2w image))  subplate_L(pseudo-GT)  subplate_R(pseudo-GT)
+TSV_PATH="/PATH/TO/TSV-FOLDERS/"  # e.g.: train.tsv / valid.tsv / test.tsv
 DATA_TYPE="dhcp"
 EXP_TAG="Submarine-wKinetic-wShear"
 DEVICE="cuda:0"
